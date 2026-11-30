@@ -13,3 +13,6 @@ rattler-build --build ./recipe.yaml
 ```
 ## Limitations
 Currently the recipe only supports Linux on x86-64. Based on dependencies, it should work on other Linux target platforms but this has been untested. More work is needed to support Windows.
+
+### Contributing
+If you are willing to fix any bugs or add further support, please create an issue or a pull request.
